@@ -1,0 +1,22 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+.eggs/
+build/
+dist/
+*.whl
+*.pyc
+.pytest_cache/
+.coverage
+.idea
+.env
+.venv/
+bge-base-zh-v1.5
+bge-reranker-base
